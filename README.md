@@ -1,4 +1,9 @@
 # PTMLocalization. 
+
+PTMLocalization derives from the glycopeptide localization code of MetaMorpheus
+(https://github.com/smith-chem-wisc/MetaMorpheus, MIT License). LICENSE names its
+copyright holders.
+
 The program could be used for O-Glycopeptide ETD/EThcD spectrum O-Glycan localization. 
 
 

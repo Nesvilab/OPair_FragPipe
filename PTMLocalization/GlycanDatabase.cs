@@ -233,7 +233,7 @@ namespace EngineLayer
         }
 
         //This function build fragments based on the general core of NGlyco fragments. 
-        //From https://github.com/mobiusklein/glycopeptidepy/structure/fragmentation_strategy/glycan.py#L408
+        //From https://github.com/mobiusklein/glycopeptidepy/blob/master/src/glycopeptidepy/structure/fragmentation_strategy/glycan.py
         //The fragment generation is not as good as structure based method. So it is better to use a structure based N-Glycan database.
         public static List<GlycanIon> NGlycanCompositionFragments(byte[] kind)
         {
@@ -498,7 +498,7 @@ namespace EngineLayer
         }
 
         //This function build fragments based on the general core of OGlyco fragments. 
-        //From https://github.com/mobiusklein/glycopeptidepy/structure/fragmentation_strategy/glycan.py
+        //From https://github.com/mobiusklein/glycopeptidepy/blob/master/src/glycopeptidepy/structure/fragmentation_strategy/glycan.py
         //The fragment generation is not as good as structure based method. So it is better to use a structure based O-Glycan database.
         public static List<GlycanIon> OGlycanCompositionFragments(byte[] kind)
         {

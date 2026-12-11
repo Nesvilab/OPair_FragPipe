@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <TargetFramework>net6.0</TargetFramework>
-    <Company>http://smith.chem.wisc.edu</Company>
+    <Company>https://smith.chem.wisc.edu/</Company>
     <PackageTags>Proteomics, O-Pair, O-Glycosylation localization, PTM localization, O-Glycan, N-Glycan.</PackageTags>
     <PackageProjectUrl></PackageProjectUrl>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
